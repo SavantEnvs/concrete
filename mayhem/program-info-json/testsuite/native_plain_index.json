@@ -1,0 +1,16 @@
+{"keyset":{"lweSecretKeys":[{"id":0,"params":{"lweDimension":8,"integerPrecision":64,"keyType":"binary"}}]},
+ "circuits":[{"name":"main",
+  "inputs":[
+   {"rawInfo":{"shape":{"dimensions":[2]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[2]},"concreteShape":{"dimensions":[2]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"integer":{"width":4,"isSigned":false,"mode":{"native":{}}}}}}},
+   {"rawInfo":{"shape":{"dimensions":[3]},"integerPrecision":8,"isSigned":true},
+    "typeInfo":{"plaintext":{"shape":{"dimensions":[3]},"integerPrecision":8,"isSigned":true}}},
+   {"rawInfo":{"shape":{"dimensions":[]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"index":{"shape":{"dimensions":[]},"integerPrecision":64,"isSigned":false}}}],
+  "outputs":[
+   {"rawInfo":{"shape":{"dimensions":[2]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[2]},"concreteShape":{"dimensions":[2]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"integer":{"width":4,"isSigned":false,"mode":{"native":{}}}}}}}]}]}

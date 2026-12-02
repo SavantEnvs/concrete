@@ -1,0 +1,11 @@
+project: savantenvs/concrete
+target: transport-value-json
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transport-value-json/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_transport_value_json
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,21 @@
+# Cap'n Proto stream framing: segment count - 1 (u32 LE), then each segment size in words.
+seg1="\x00\x00\x00\x00"
+seg2="\x01\x00\x00\x00"
+seg3="\x02\x00\x00\x00"
+# struct pointer to root (offset 0, 1 data word, N pointer words) and list pointers.
+root_ptr="\x00\x00\x00\x00\x00\x00\x03\x00"
+list_composite="\x01\x00\x00\x00\x17\x00\x00\x00"
+blob_list="\x01\x00\x00\x00\x0e\x00\x00\x00"
+# u16 enum/union tags: Modulus native, powerOfTwo, integer modulus discriminants; compression none/seed.
+u16_0="\x00\x00"
+u16_1="\x01\x00"
+u16_2="\x02\x00"
+# common LWE/GLWE parameter values (u32 LE).
+poly_64="\x40\x00\x00\x00"
+poly_1024="\x00\x04\x00\x00"
+poly_2048="\x00\x08\x00\x00"
+prec_64="\x40\x00\x00\x00"
+dim_8="\x08\x00\x00\x00"
+level_1="\x01\x00\x00\x00"
+baselog_4="\x04\x00\x00\x00"
+variance_1e-10="\xbb\xbd\xd7\xd9\xdf\x7c\xdb\x3d"

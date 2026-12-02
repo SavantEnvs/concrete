@@ -1,0 +1,12 @@
+project: savantenvs/concrete
+target: server-keyset
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/server-keyset/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_server_keyset
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/server-keyset/server-keyset.dict

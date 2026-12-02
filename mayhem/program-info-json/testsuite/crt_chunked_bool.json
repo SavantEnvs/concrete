@@ -1,0 +1,20 @@
+{"keyset":{"lweSecretKeys":[{"id":0,"params":{"lweDimension":8,"integerPrecision":64,"keyType":"binary"}}]},
+ "circuits":[{"name":"crt",
+  "inputs":[
+   {"rawInfo":{"shape":{"dimensions":[3]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[]},"concreteShape":{"dimensions":[3]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"integer":{"width":8,"isSigned":true,"mode":{"crt":{"moduli":[7,8,9]}}}}}}},
+   {"rawInfo":{"shape":{"dimensions":[2,4]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[2]},"concreteShape":{"dimensions":[2,4]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"integer":{"width":8,"isSigned":false,"mode":{"chunked":{"size":4,"width":2}}}}}}}],
+  "outputs":[
+   {"rawInfo":{"shape":{"dimensions":[]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[]},"concreteShape":{"dimensions":[]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"boolean":{}}}}},
+   {"rawInfo":{"shape":{"dimensions":[3]},"integerPrecision":64,"isSigned":false},
+    "typeInfo":{"lweCiphertext":{"abstractShape":{"dimensions":[]},"concreteShape":{"dimensions":[3]},"integerPrecision":64,
+      "encryption":{"keyId":0,"variance":1e-10,"lweDimension":8,"modulus":{"modulus":{"native":{}}}},"compression":"none",
+      "encoding":{"integer":{"width":8,"isSigned":true,"mode":{"crt":{"moduli":[7,8,9]}}}}}}}]}]}

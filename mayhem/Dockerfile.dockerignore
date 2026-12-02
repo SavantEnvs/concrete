@@ -1,0 +1,6 @@
+# Used by BuildKit instead of upstream's root .dockerignore (which drops **/.git) for
+# `docker build -f mayhem/Dockerfile .`: the commit image must carry the full repo incl. .git.
+mayhem/build/
+**/.mypy_cache
+**/.venv
+**/.pytest_cache
